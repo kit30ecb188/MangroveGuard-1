@@ -45,3 +45,7 @@ Common findings:
   handler.
 - Component defined inside a component: move it to module level.
 - File over 600 lines: move a component, hook or helper into its own file.
+
+## App structure
+- Keep the conservation overview and each instrument view in separate TanStack routes, with navigation in the root shell, so every view has a shareable URL.
+- Treat the sensor and incident values as explicitly labeled demonstration data until real services are connected; no hardware dispatch may be implied.
